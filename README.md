@@ -47,11 +47,11 @@ codex plugin marketplace add jpeslar1/john-peslar-ai-skills
 Collections:
 
 ```bash
-codex plugin install strategy-thinking@john-peslar-ai-skills
-codex plugin install ai-automation@john-peslar-ai-skills
-codex plugin install lead-generation@john-peslar-ai-skills
-codex plugin install content-distribution@john-peslar-ai-skills
-codex plugin install sales-101@john-peslar-ai-skills
+codex plugin add strategy-thinking@john-peslar-ai-skills
+codex plugin add ai-automation@john-peslar-ai-skills
+codex plugin add lead-generation@john-peslar-ai-skills
+codex plugin add content-distribution@john-peslar-ai-skills
+codex plugin add sales-101@john-peslar-ai-skills
 ```
 
 ## Skills
@@ -1038,7 +1038,8 @@ John Peslar builds AI systems for founders and teams who want practical automati
 - Join Agent J: https://www.skool.com/agent-j
 - Follow John: https://x.com/johnwhereareu
 - Explore LeadPanther: https://leadpanther.ai
-- Explore Zevari: https://zevari.ai
+- Explore Zevari, the SDR harness for your AI: https://zevari.ai
+- Give your AI an AI Sales Director, outbound playbooks, automations and LinkedIn and email sending: https://github.com/zevarihq/ai-sdr-kit
 
 ## Contributing
 
